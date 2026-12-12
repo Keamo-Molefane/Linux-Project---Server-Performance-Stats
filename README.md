@@ -37,7 +37,7 @@ The script displays the following information:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Keamo-Molefane/Linux-Project---Server-Performance-Stats.git
    ```
 
 2. Navigate into the project directory:
@@ -66,7 +66,7 @@ bash server-stats.sh
 
 ## Project Page
 
-GitHub Repository: YOUR_GITHUB_REPOSITORY_URL
+GitHub Repository: https://github.com/Keamo-Molefane/Linux-Project---Server-Performance-Stats.git
 
 ## Author
 
